@@ -1,0 +1,40 @@
+{
+  "pack": "core_goals",
+  "author": "Programigy",
+  "about": "Daily quests and achievements. Quest goals grow with your usual day, and achievements repeat at ten times the goal.",
+  "quests": [
+    {"id": "warm_up", "name": "Warm up the keys", "counts": "keys", "min_goal": 500, "size": 1},
+    {"id": "long_day", "name": "Put in a shift", "counts": "keys", "min_goal": 1500, "size": 3},
+    {"id": "pest_control", "name": "Pest control", "counts": "kills", "min_goal": 30, "size": 2},
+    {"id": "boss_rush", "name": "Close the big tickets", "counts": "bosses", "min_goal": 3, "size": 2},
+    {"id": "precision", "name": "Precision work", "counts": "crits", "min_goal": 60, "size": 2},
+    {"id": "save_early", "name": "Save early, save often", "counts": "finishers", "min_goal": 5, "size": 2},
+    {"id": "in_flow", "name": "Reach Overdrive", "counts": "overdrives", "min_goal": 2, "size": 2},
+    {"id": "progress", "name": "Clear the backlog", "counts": "stages", "min_goal": 4, "size": 2},
+    {"id": "self_improvement", "name": "Self-improvement", "counts": "levels", "min_goal": 2, "size": 2},
+    {"id": "hoarder", "name": "Fill your pockets", "counts": "items", "min_goal": 4, "size": 1},
+    {"id": "window_shopping", "name": "Find something shiny", "counts": "rares", "min_goal": 1, "size": 2},
+    {"id": "field_trip", "name": "Take a field trip", "counts": "travels", "min_goal": 1, "size": 1},
+    {"id": "study_hall", "name": "Study hall", "counts": "codechecks", "min_goal": 2, "size": 2},
+    {"id": "hot_streak", "name": "Hot streak", "counts": "best_combo", "min_goal": 60, "size": 3}
+  ],
+  "achievements": [
+    {"id": "keys", "name": "Tip of the Fingers", "counts": "keys", "first_goal": 1000, "title": "Keymasher"},
+    {"id": "kills", "name": "Exterminator", "counts": "kills", "first_goal": 100, "title": "Bug Slayer"},
+    {"id": "bosses", "name": "Big Ticket Energy", "counts": "bosses", "first_goal": 10, "title": "Boss Closer"},
+    {"id": "crits", "name": "Right Between the Braces", "counts": "crits", "first_goal": 100, "title": "Sharpshooter"},
+    {"id": "finishers", "name": "Did I Save?", "counts": "finishers", "first_goal": 25, "title": "Compulsive Saver"},
+    {"id": "overdrives", "name": "Taste the Rainbow", "counts": "overdrives", "first_goal": 5, "title": "Rainbow Coder"},
+    {"id": "best_combo", "name": "No Time to Think", "counts": "best_combo", "first_goal": 50, "title": "Unbroken"},
+    {"id": "best_stage", "name": "Further Down the Stack", "counts": "best_stage", "first_goal": 10, "title": "Stack Diver"},
+    {"id": "levels", "name": "Senior by Lunchtime", "counts": "levels", "first_goal": 10, "title": "10x Developer"},
+    {"id": "items", "name": "Desk Clutter", "counts": "items", "first_goal": 20, "title": "Hoarder"},
+    {"id": "rares", "name": "Good Taste", "counts": "rares", "first_goal": 5, "title": "Collector"},
+    {"id": "travels", "name": "Remote Worker", "counts": "travels", "first_goal": 3, "title": "Digital Nomad"},
+    {"id": "eggs", "name": "Breakfast of Champions", "counts": "eggs", "first_goal": 1, "title": "Egg Whisperer"},
+    {"id": "codechecks", "name": "Teacher's Pet", "counts": "codechecks", "first_goal": 5, "title": "Scholar"},
+    {"id": "quests", "name": "Ticket Closed", "counts": "quests", "first_goal": 5, "title": "Sprint Champion"},
+    {"id": "days", "name": "Back Again", "counts": "days", "first_goal": 3, "title": "Regular"},
+    {"id": "refactors", "name": "This Time It'll Be Clean", "counts": "refactors", "first_goal": 1, "title": "Refactorer"}
+  ]
+}

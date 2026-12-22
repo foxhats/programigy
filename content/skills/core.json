@@ -1,0 +1,30 @@
+{
+  "pack": "core_skills",
+  "author": "Programigy",
+  "about": "Four starting branches. Every skill can be ranked up forever.",
+  "skills": [
+    {"id": "strong_typing", "name": "Strong Typing", "branch": "Impact", "flavor": "The keys fear you.", "effects": [{"stat": "damage", "power": 1}]},
+    {"id": "sharp_eye", "name": "Sharp Eye", "branch": "Impact", "flavor": "Spots the bug on line 1.", "effects": [{"stat": "crit_chance", "power": 1}], "needs": 3},
+    {"id": "root_cause", "name": "Root Cause", "branch": "Impact", "flavor": "Not the symptom. The cause.", "effects": [{"stat": "crit_damage", "power": 1}], "needs": 5},
+    {"id": "save_scum", "name": "Compulsive Saver", "branch": "Impact", "flavor": "Ctrl+S is punctuation.", "effects": [{"stat": "finisher", "power": 1}, {"stat": "finisher_speed", "power": 1}], "needs": 8},
+    {"id": "boss_fight", "name": "Ship It", "branch": "Impact", "flavor": "Bosses are just big tickets.", "effects": [{"stat": "damage", "power": 1, "when": "boss"}], "needs": 15},
+
+    {"id": "deep_focus", "name": "Deep Focus", "branch": "Flow", "flavor": "Headphones on. World off.", "effects": [{"stat": "combo_time", "power": 1}]},
+    {"id": "momentum", "name": "Momentum", "branch": "Flow", "flavor": "One more function.", "effects": [{"stat": "combo_power", "power": 1}], "needs": 3},
+    {"id": "early_overdrive", "name": "Quick Warm-Up", "branch": "Flow", "flavor": "From zero to rainbow.", "effects": [{"stat": "overdrive_start", "power": 1}], "needs": 5},
+    {"id": "in_the_zone", "name": "In the Zone", "branch": "Flow", "flavor": "What time is it? What day is it?", "effects": [{"stat": "damage", "power": 1, "when": "overdrive"}], "needs": 8},
+    {"id": "power_nap", "name": "Power Nap", "branch": "Flow", "flavor": "The answer came to you in the shower.", "effects": [{"stat": "rested", "power": 1}, {"stat": "damage", "power": 1, "when": "rested"}], "needs": 10},
+
+    {"id": "stock_options", "name": "Stock Options", "branch": "Fortune", "flavor": "Vesting now.", "effects": [{"stat": "gold", "power": 1}]},
+    {"id": "scavenger", "name": "Scavenger", "branch": "Fortune", "flavor": "There's gold in that old repo.", "effects": [{"stat": "luck", "power": 1}], "needs": 3},
+    {"id": "digital_nomad", "name": "Digital Nomad", "branch": "Fortune", "flavor": "Works from anywhere with a socket.", "effects": [{"stat": "travel_cost", "power": 1}, {"stat": "abundance", "power": 1}], "needs": 5},
+    {"id": "egg_hunter", "name": "Egg Hunter", "branch": "Fortune", "flavor": "Easter eggs count.", "effects": [{"stat": "egg_chance", "power": 1}, {"stat": "pet_xp", "power": 1}], "needs": 8},
+    {"id": "overtime_pay", "name": "Overtime Pay", "branch": "Fortune", "flavor": "This one's fictional.", "effects": [{"stat": "quest_reward", "power": 1}], "needs": 10},
+
+    {"id": "read_the_docs", "name": "Read the Docs", "branch": "Wisdom", "flavor": "All of them. Even the changelog.", "effects": [{"stat": "xp", "power": 1}]},
+    {"id": "curious_mind", "name": "Curious Mind", "branch": "Wisdom", "flavor": "But why does it work?", "effects": [{"stat": "codecheck_speed", "power": 1}], "needs": 3},
+    {"id": "total_recall", "name": "Total Recall", "branch": "Wisdom", "flavor": "Remembers the flag for tar.", "effects": [{"stat": "codecheck_crits", "power": 1}], "needs": 5},
+    {"id": "aha_moment", "name": "Aha Moment", "branch": "Wisdom", "flavor": "Oh. OH.", "effects": [{"stat": "damage", "power": 1, "when": "codecheck"}], "needs": 8},
+    {"id": "night_school", "name": "Night School", "branch": "Wisdom", "flavor": "Class starts at 10pm.", "effects": [{"stat": "xp", "power": 1, "when": "night"}], "needs": 10}
+  ]
+}

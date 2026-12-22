@@ -1,0 +1,56 @@
+{
+  "pack": "core_items",
+  "author": "Programigy",
+  "about": "Starting gear for all four slots, and the affixes that rarer gear can roll.",
+  "items": [
+    {"id": "sticky_membrane", "slot": "keyboard", "name": "Sticky Membrane Board", "flavor": "The E key works if you believe in it.", "effects": [{"stat": "damage", "power": 1}]},
+    {"id": "clacky_relic", "slot": "keyboard", "name": "Clacky Relic", "flavor": "Your neighbours know your commit schedule.", "effects": [{"stat": "crit_damage", "power": 2}]},
+    {"id": "split_board", "slot": "keyboard", "name": "Split Keyboard of Balance", "flavor": "Half the keyboard. Twice the explaining.", "effects": [{"stat": "combo_power", "power": 2}]},
+    {"id": "forty_percent", "slot": "keyboard", "name": "40% Keyboard", "flavor": "Numbers are on layer four. Probably.", "effects": [{"stat": "damage", "power": 3, "when": "wounded"}]},
+    {"id": "ctrl_s_hammer", "slot": "keyboard", "name": "Hammer of Ctrl+S", "flavor": "Saved. Saved. Saved. Saved.", "effects": [{"stat": "finisher", "power": 3}, {"stat": "finisher_speed", "power": 1}]},
+    {"id": "rgb_waterfall", "slot": "keyboard", "name": "RGB Waterfall", "flavor": "Every colour adds one frame per second.", "effects": [{"stat": "damage", "power": 2, "when": "overdrive"}, {"stat": "overdrive_start", "power": 1}]},
+    {"id": "blank_keycaps", "slot": "keyboard", "name": "Blank Keycaps", "flavor": "You know where they are. You hope.", "effects": [{"stat": "crit_chance", "power": 2}]},
+
+    {"id": "kitchen_chair", "slot": "chair", "name": "Kitchen Chair", "flavor": "Temporary, since 2021.", "effects": [{"stat": "rested", "power": 2}]},
+    {"id": "gaming_throne", "slot": "chair", "name": "Gaming Throne", "flavor": "The racing stripes make you compile faster.", "effects": [{"stat": "damage", "power": 2, "when": "combo_50"}]},
+    {"id": "ergo_exoskeleton", "slot": "chair", "name": "Ergonomic Exoskeleton", "flavor": "Seventeen levers. One does something.", "effects": [{"stat": "combo_time", "power": 2}]},
+    {"id": "standing_desk", "slot": "chair", "name": "Standing Desk", "flavor": "Not a chair. That's the point.", "effects": [{"stat": "xp", "power": 2}]},
+    {"id": "beanbag", "slot": "chair", "name": "Bottomless Beanbag", "flavor": "Nobody has ever left it on purpose.", "effects": [{"stat": "abundance", "power": 2}]},
+    {"id": "exercise_ball", "slot": "chair", "name": "Exercise Ball", "flavor": "Great for your core dump.", "effects": [{"stat": "luck", "power": 1}, {"stat": "travel_cost", "power": 2}]},
+    {"id": "server_rack", "slot": "chair", "name": "Warm Server Rack", "flavor": "Loud, hot, and technically a seat.", "effects": [{"stat": "gold", "power": 3, "when": "night"}]},
+
+    {"id": "chipped_mug", "slot": "mug", "name": "Chipped Mug", "flavor": "World's Okayest Developer.", "effects": [{"stat": "xp", "power": 1}]},
+    {"id": "cold_brew", "slot": "mug", "name": "Forgotten Cold Brew", "flavor": "It was hot brew this morning.", "effects": [{"stat": "damage", "power": 2, "when": "fresh"}]},
+    {"id": "bottomless_mug", "slot": "mug", "name": "Bottomless Mug", "flavor": "while (mug.empty()) refill();", "effects": [{"stat": "combo_time", "power": 1}, {"stat": "combo_power", "power": 1}]},
+    {"id": "energy_drink", "slot": "mug", "name": "Suspicious Energy Drink", "flavor": "Ingredients: yes.", "effects": [{"stat": "crit_chance", "power": 2, "when": "overdrive"}]},
+    {"id": "decaf", "slot": "mug", "name": "Cursed Decaf", "flavor": "It knows what it did.", "effects": [{"stat": "luck", "power": 3, "when": "low_abundance"}]},
+    {"id": "tea_of_patience", "slot": "mug", "name": "Tea of Patience", "flavor": "Steep for one full build.", "effects": [{"stat": "codecheck_speed", "power": 2}, {"stat": "codecheck_crits", "power": 1}]},
+    {"id": "conference_flask", "slot": "mug", "name": "Conference Flask", "flavor": "Free, if you scan the badge.", "effects": [{"stat": "gold", "power": 2}]},
+
+    {"id": "rubber_duck", "slot": "charm", "name": "Rubber Duck of Insight", "flavor": "It just listens.", "effects": [{"stat": "crit_chance", "power": 2, "when": "boss"}]},
+    {"id": "lucky_semicolon", "slot": "charm", "name": "Lucky Semicolon", "flavor": "Found it! Line 214.", "effects": [{"stat": "luck", "power": 2}]},
+    {"id": "sticker_laptop", "slot": "charm", "name": "Sheet of Laptop Stickers", "flavor": "Each one adds five horsepower.", "effects": [{"stat": "damage", "power": 1}, {"stat": "gold", "power": 1}]},
+    {"id": "stack_scroll", "slot": "charm", "name": "Scroll of Copied Answers", "flavor": "Marked as duplicate.", "effects": [{"stat": "codecheck_crits", "power": 3}]},
+    {"id": "usb_stick", "slot": "charm", "name": "Unlabelled USB Stick", "flavor": "Always the wrong way up. Twice.", "effects": [{"stat": "luck", "power": 1}, {"stat": "egg_chance", "power": 1}]},
+    {"id": "tiny_cactus", "slot": "charm", "name": "Tiny Desk Cactus", "flavor": "The only living thing that likes your schedule.", "effects": [{"stat": "pet_xp", "power": 2}, {"stat": "egg_chance", "power": 1}]},
+    {"id": "sprint_ticket", "slot": "charm", "name": "Ticket Marked Done", "flavor": "It isn't.", "effects": [{"stat": "quest_reward", "power": 3}]}
+  ],
+  "affixes": [
+    {"id": "overclocked", "name": "Overclocked", "effects": [{"stat": "damage", "power": 2}]},
+    {"id": "caffeinated", "name": "Caffeinated", "effects": [{"stat": "combo_time", "power": 1}]},
+    {"id": "sharp", "name": "Sharp", "effects": [{"stat": "crit_chance", "power": 1}]},
+    {"id": "brutal", "name": "Brutal", "effects": [{"stat": "crit_damage", "power": 2}]},
+    {"id": "gilded", "name": "Gilded", "effects": [{"stat": "gold", "power": 2}]},
+    {"id": "studious", "name": "Studious", "effects": [{"stat": "xp", "power": 2}]},
+    {"id": "lucky", "name": "Lucky", "effects": [{"stat": "luck", "power": 2}]},
+    {"id": "nocturnal", "name": "Nocturnal", "effects": [{"stat": "damage", "power": 2, "when": "night"}]},
+    {"id": "bosslaying", "name": "Boss-Slaying", "effects": [{"stat": "damage", "power": 2, "when": "boss"}]},
+    {"id": "flowing", "name": "Flowing", "effects": [{"stat": "combo_power", "power": 2}]},
+    {"id": "autosaving", "name": "Autosaving", "effects": [{"stat": "finisher", "power": 2}]},
+    {"id": "scholarly", "name": "Scholarly", "effects": [{"stat": "codecheck_speed", "power": 1}, {"stat": "codecheck_crits", "power": 1}]},
+    {"id": "nomadic", "name": "Nomadic", "effects": [{"stat": "travel_cost", "power": 1}, {"stat": "abundance", "power": 1}]},
+    {"id": "well_rested", "name": "Well-Rested", "effects": [{"stat": "xp", "power": 2, "when": "rested"}]},
+    {"id": "nurturing", "name": "Nurturing", "effects": [{"stat": "pet_xp", "power": 2}]},
+    {"id": "electric", "name": "Electric", "effects": [{"stat": "damage", "power": 1, "when": "overdrive"}, {"stat": "overdrive_start", "power": 1}]}
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "pack": "core_regions",
+  "author": "Programigy",
+  "about": "The eight starting regions and the name prefixes for returning monsters.",
+  "regions": [
+    {
+      "id": "serpent_caverns", "name": "Serpent Caverns", "color": "#7bd88f", "favours": "keyboard",
+      "flavor": "Everything here is indented by exactly four spaces. Or else.",
+      "monsters": [
+        {"id": "indentation_eel", "name": "Indentation Eel", "flavor": "Slips in when you mix tabs and spaces."},
+        {"id": "off_by_one_asp", "name": "Off-by-One Asp", "flavor": "Has either 9 or 11 fangs."},
+        {"id": "null_pointer", "name": "Null Pointer", "flavor": "Points at you. Then at nothing."},
+        {"id": "shadow_variable", "name": "Shadowed Variable", "flavor": "Same name as its brother. Different value."},
+        {"id": "circular_import", "name": "Circular Import", "flavor": "Eats its own tail, then blames you."},
+        {"id": "typo_viper", "name": "Typo Vpier", "flavor": "You read that wrong the first time."}
+      ],
+      "bosses": [
+        {"id": "traceback_hydra", "name": "Traceback Hydra", "flavor": "Forty heads. Only the last one matters."},
+        {"id": "infinite_ouroboros", "name": "Infinite Ouroboros", "flavor": "while true."}
+      ]
+    },
+    {
+      "id": "tangled_web", "name": "Tangled Web", "color": "#c792ea", "favours": "charm",
+      "flavor": "Every strand depends on 900 other strands.",
+      "monsters": [
+        {"id": "callback_spider", "name": "Callback Spider", "flavor": "It will get back to you. And back. And back."},
+        {"id": "undefined_moth", "name": "Undefined Moth", "flavor": "Is not a function."},
+        {"id": "cookie_mite", "name": "Cookie Mite", "flavor": "Would like your consent to bite."},
+        {"id": "zindex_wraith", "name": "Z-Index Wraith", "flavor": "Always in front. Nobody knows why."},
+        {"id": "broken_link", "name": "Broken Link", "flavor": "404: monster not found."},
+        {"id": "popup_imp", "name": "Popup Imp", "flavor": "Asks you to subscribe between attacks."}
+      ],
+      "bosses": [
+        {"id": "dependency_queen", "name": "Dependency Queen", "flavor": "Remove one leg and eleven others fall off."},
+        {"id": "cors_warden", "name": "CORS Warden", "flavor": "You're not from around here."}
+      ]
+    },
+    {
+      "id": "moon_quarry", "name": "Moon Quarry", "color": "#82aaff", "favours": "mug",
+      "flavor": "Low gravity. Arrays start at one.",
+      "monsters": [
+        {"id": "nil_golem", "name": "Nil Golem", "flavor": "Attempt to index a nil golem."},
+        {"id": "table_mimic", "name": "Table Mimic", "flavor": "Looks like a list. Acts like a dictionary."},
+        {"id": "global_leech", "name": "Global Leech", "flavor": "Somebody forgot to write local."},
+        {"id": "metatable_mole", "name": "Metatable Mole", "flavor": "There's always another table underneath."},
+        {"id": "yield_ghost", "name": "Yielding Ghost", "flavor": "Paused in 2019. Never resumed."},
+        {"id": "crater_lag", "name": "Crater Lag", "flavor": "Arrives a moment after it hits you."}
+      ],
+      "bosses": [
+        {"id": "garbage_collector", "name": "Garbage Collector", "flavor": "Comes for everything, eventually."},
+        {"id": "eclipse_of_scope", "name": "Eclipse of Scope", "flavor": "You can't see it from in here."}
+      ]
+    },
+    {
+      "id": "iron_foundry", "name": "Iron Foundry", "color": "#f78c6c", "favours": "keyboard",
+      "flavor": "Forty minutes to compile. Two seconds to crash.",
+      "monsters": [
+        {"id": "segfault_slag", "name": "Segfault Slag", "flavor": "Core dumped on your boots."},
+        {"id": "dangling_hook", "name": "Dangling Pointer", "flavor": "Whatever it held is long gone."},
+        {"id": "memory_leak", "name": "Memory Leak", "flavor": "Small now. Check back tomorrow."},
+        {"id": "missing_semicolon", "name": "Missing Semicolon", "flavor": "Error reported 200 lines away from it."},
+        {"id": "linker_gremlin", "name": "Linker Gremlin", "flavor": "Undefined reference to 'mercy'."},
+        {"id": "overflow_ooze", "name": "Overflow Ooze", "flavor": "At 2,147,483,647 health it becomes very negative."}
+      ],
+      "bosses": [
+        {"id": "template_titan", "name": "Template Titan", "flavor": "Its battle cry is 4,000 lines long."},
+        {"id": "undefined_behemoth", "name": "Undefined Behemoth", "flavor": "May do anything at all, and still be correct."}
+      ]
+    },
+    {
+      "id": "endless_library", "name": "Endless Library", "color": "#ffd166", "favours": "chair",
+      "flavor": "The docs are here somewhere. They describe version 2.",
+      "monsters": [
+        {"id": "stale_comment", "name": "Stale Comment", "flavor": "Adds one to x. (It does not.)"},
+        {"id": "todo_moth", "name": "Todo Moth", "flavor": "Will be removed before release. 2014."},
+        {"id": "regex_rune", "name": "Regex Rune", "flavor": "You wrote it. You can't read it."},
+        {"id": "encoding_imp", "name": "Encoding Imp", "flavor": "Says hello in question marks."},
+        {"id": "dead_code", "name": "Dead Code", "flavor": "Never runs. Never leaves."},
+        {"id": "magic_number", "name": "Magic Number", "flavor": "It's 7. Don't ask, don't change it."}
+      ],
+      "bosses": [
+        {"id": "legacy_librarian", "name": "Legacy Librarian", "flavor": "The only one who knows how payroll works."},
+        {"id": "spec_leviathan", "name": "Spec Leviathan", "flavor": "Version 47, final, final, really final."}
+      ]
+    },
+    {
+      "id": "merge_marsh", "name": "Merge Marsh", "color": "#4ecdc4", "favours": "charm",
+      "flavor": "<<<<<<< yours. ======= theirs. >>>>>>> nobody's.",
+      "monsters": [
+        {"id": "detached_head", "name": "Detached Head", "flavor": "Rolling around, looking for a branch."},
+        {"id": "force_pusher", "name": "Force Pusher", "flavor": "There used to be more monsters here."},
+        {"id": "stash_toad", "name": "Stash Toad", "flavor": "Sitting on work you forgot about."},
+        {"id": "wip_wisp", "name": "WIP Wisp", "flavor": "Its name is 'asdf fix 2'."},
+        {"id": "rebase_reed", "name": "Rebase Reed", "flavor": "Claims it has always been this way."},
+        {"id": "line_ending_newt", "name": "Line-Ending Newt", "flavor": "Changed every line in the file. Invisibly."}
+      ],
+      "bosses": [
+        {"id": "merge_conflict_hydra", "name": "Merge Conflict Hydra", "flavor": "Resolve one head and two more conflict."},
+        {"id": "friday_deploy", "name": "Friday Deploy", "flavor": "It's 4:55pm. What could go wrong?"}
+      ]
+    },
+    {
+      "id": "deadlock_keep", "name": "Deadlock Keep", "color": "#ff5370", "favours": "chair",
+      "flavor": "The gate opens once the drawbridge lowers. The drawbridge...",
+      "monsters": [
+        {"id": "race_condition", "name": "Race Condition", "flavor": "Hits you, then arrives."},
+        {"id": "mutex_knight", "name": "Mutex Knight", "flavor": "One at a time, please."},
+        {"id": "zombie_process", "name": "Zombie Process", "flavor": "Already dead. Still on the list."},
+        {"id": "heisenbug", "name": "Heisenbug", "flavor": "Vanishes when you attach a debugger."},
+        {"id": "starved_thread", "name": "Starved Thread", "flavor": "Has been next in line since Tuesday."},
+        {"id": "busy_waiter", "name": "Busy Waiter", "flavor": "Are we there yet? Are we there yet?"}
+      ],
+      "bosses": [
+        {"id": "the_deadlock", "name": "The Deadlock", "flavor": "It won't move until you do."},
+        {"id": "kernel_panic", "name": "Kernel Panic", "flavor": "Everybody stay calm. Except the kernel."}
+      ]
+    },
+    {
+      "id": "null_wastes", "name": "Null Wastes", "color": "#a6accd", "favours": "mug",
+      "flavor": "This page intentionally left undefined.",
+      "monsters": [
+        {"id": "empty_string", "name": "Empty String", "flavor": "''"},
+        {"id": "lost_packet", "name": "Lost Packet", "flavor": "Did you get that? Did you get that?"},
+        {"id": "timeout_husk", "name": "Timeout Husk", "flavor": "It nearly said something."},
+        {"id": "nan_nomad", "name": "NaN Nomad", "flavor": "Isn't even equal to itself."},
+        {"id": "cache_mirage", "name": "Cache Mirage", "flavor": "That was true an hour ago."},
+        {"id": "orphan_file", "name": "Orphan File", "flavor": "temp_final_old(2).bak"}
+      ],
+      "bosses": [
+        {"id": "void_star", "name": "Void Star", "flavor": "Could be anything. Is nothing."},
+        {"id": "production_outage", "name": "Production Outage", "flavor": "Works on your machine."}
+      ]
+    }
+  ],
+  "prefixes": [
+    {"id": "flaky", "name": "Flaky"},
+    {"id": "legacy", "name": "Legacy"},
+    {"id": "recursive", "name": "Recursive"},
+    {"id": "undocumented", "name": "Undocumented"},
+    {"id": "deprecated", "name": "Deprecated"},
+    {"id": "minified", "name": "Minified"},
+    {"id": "intermittent", "name": "Intermittent"},
+    {"id": "enterprise", "name": "Enterprise"},
+    {"id": "multithreaded", "name": "Multithreaded"},
+    {"id": "obfuscated", "name": "Obfuscated"},
+    {"id": "mission_critical", "name": "Mission-Critical"},
+    {"id": "eldritch", "name": "Eldritch"}
+  ]
+}

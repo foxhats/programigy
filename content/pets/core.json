@@ -1,0 +1,17 @@
+{
+  "pack": "core_pets",
+  "author": "Programigy",
+  "about": "The first ten companions. Each has four forms: hatchling, then evolutions at levels 10, 25 and 50.",
+  "pets": [
+    {"id": "duck", "forms": ["Duckling", "Rubber Duck", "Debug Drake", "Grand Quacksplainer"], "face": "(o>", "flavor": "Listens to your whole problem. Says nothing. You solve it.", "effects": [{"stat": "crit_chance", "power": 1}, {"stat": "crit_damage", "power": 1}]},
+    {"id": "crab", "forms": ["Hermit Crab", "Borrow Crab", "Crustacean", "Fearless Concurrency"], "face": "(\\/)oo(\\/)", "flavor": "Will not let you borrow anything twice.", "effects": [{"stat": "damage", "power": 2}]},
+    {"id": "penguin", "forms": ["Chick", "Kernel Penguin", "Root Penguin", "Emperor of Uptime"], "face": "<(\")", "flavor": "By the way, it uses a different distro now.", "effects": [{"stat": "combo_time", "power": 1}, {"stat": "damage", "power": 1}]},
+    {"id": "gopher", "forms": ["Pup", "Tunnel Gopher", "Routine Gopher", "Gopher Swarm"], "face": "('ϖ')", "flavor": "if err != nil, it digs.", "effects": [{"stat": "gold", "power": 2}]},
+    {"id": "snake", "forms": ["Noodle", "Garter Script", "Python", "World Serpent"], "face": "~~~~8>", "flavor": "Batteries included. Please don't ask where.", "effects": [{"stat": "xp", "power": 2}]},
+    {"id": "cat", "forms": ["Kitten", "Keyboard Cat", "Piped Cat", "Concatenator"], "face": "=^.^=", "flavor": "Has contributed 'jjjjjjjjj;' to production.", "effects": [{"stat": "luck", "power": 2}]},
+    {"id": "sloth", "forms": ["Napling", "Lazy Loader", "Deferred Sloth", "Eventually Consistent"], "face": "(-_-)zz", "flavor": "Will evaluate that when somebody needs it.", "effects": [{"stat": "rested", "power": 3}, {"stat": "abundance", "power": 1}]},
+    {"id": "owl", "forms": ["Owlet", "Night Owl", "On-Call Owl", "Oracle of 3am"], "face": "{O,O}", "flavor": "Pager in one talon. Coffee in the other.", "effects": [{"stat": "codecheck_speed", "power": 2}, {"stat": "damage", "power": 1, "when": "night"}]},
+    {"id": "tardigrade", "forms": ["Speck", "Water Bear", "Fault-Tolerant Bear", "Five Nines"], "face": "(oOOo)", "flavor": "Survived the migration.", "effects": [{"stat": "damage", "power": 2, "when": "boss"}]},
+    {"id": "dragon", "forms": ["Ember", "Compiler Drake", "Optimising Dragon", "Dragon of the Book"], "face": "<:3~~~", "flavor": "Hoards warnings. Treats them as errors.", "effects": [{"stat": "finisher", "power": 2}, {"stat": "crit_damage", "power": 1}]}
+  ]
+}
