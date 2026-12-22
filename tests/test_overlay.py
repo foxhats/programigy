@@ -88,6 +88,9 @@ class Sound(unittest.TestCase):
             self.assertEqual({p.stem for p in (Path(folder) / "sounds").iterdir()}, set(sound.SOUNDS))
             sounds.on_event("quest", "", {})
             self.assertEqual(popen.call_count, 1)
+            command = popen.call_args.args[0]
+            self.assertEqual(command[:3], ["env", "LC_ALL=C", "pw-play"])      # or 0.35 can mean 0
+            self.assertIn("--media-role=Programigy", command)   # or it changes other apps' volume
             sounds.on_event("quest", "", {})            # too soon
             sounds.muted, now[0] = True, 200.0
             sounds.on_event("quest", "", {})

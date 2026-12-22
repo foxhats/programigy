@@ -56,7 +56,11 @@ class Sounds:
         if config.SOUND:
             volume = min(1.0, max(0.0, config.VOLUME))
             if shutil.which("pw-play"):
-                self._command = ["pw-play", f"--volume={volume:.2f}"]
+                # LC_ALL=C because pw-play reads 0.35 as 0 where decimals use a comma.
+                # The role is ours alone because the volume is remembered for the whole
+                # role, and the default one, Music, is shared with other players.
+                self._command = ["env", "LC_ALL=C", "pw-play", "--media-role=Programigy",
+                                 f"--volume={volume:.2f}"]
             elif shutil.which("paplay"):
                 self._command = ["paplay", f"--volume={int(65536 * volume)}"]
         if self._command:
